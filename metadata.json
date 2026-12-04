@@ -1,0 +1,6 @@
+{
+  "name": "Etotuku — Bangladesh Digital Marketplace",
+  "description": "প্রয়োজনীয় সব ডিজিটাল পণ্য, এক ঠিকানায়। Bangladesh's curated multi-vendor marketplace for e-books, design templates, courses, and software resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

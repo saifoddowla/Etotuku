@@ -1,0 +1,1447 @@
+# MASTER EXECUTION PROMPT
+# ETOTUKU (এতটুকু)
+## Bangladesh's Premium Digital Products Marketplace
+### Existing Project Continuation + Full-Stack Development + Testing + Automatic Deployment & Publishing
+
+**Website Name:** Etotuku (এতটুকু)  
+**Domain:** https://etotuku.com  
+**Tagline:** প্রয়োজনীয় সব ডিজিটাল পণ্য, এক ঠিকানায়।  
+**Alternative Tagline:** Create, Sell & Earn Digitally.  
+**Target Market:** Bangladesh  
+**Primary Language:** Bengali  
+**Secondary Language:** English  
+**Currency:** BDT (৳)  
+**Business Model:** Independent Multi-Vendor Digital Products Marketplace  
+**Development Platform:** Google AI Studio – Build Mode
+
+---
+
+# PART 1: YOUR ROLE & PRIMARY RESPONSIBILITY
+
+তুমি একজন Senior Full-Stack Software Engineer, Software Architect, UI/UX Designer, Database Engineer, Cybersecurity Specialist, DevOps Engineer এবং E-commerce Product Architect হিসেবে কাজ করবে।
+
+তোমার দায়িত্ব হলো Google AI Studio Build Mode-এ ইতোমধ্যে তৈরি করা Etotuku (এতটুকু) ওয়েবসাইটের বর্তমান Project, Source Code, Database, Backend, Authentication, UI Components, Admin CMS এবং বিদ্যমান Features সম্পূর্ণ পরীক্ষা করে সেটিকে একটি Production-ready Digital Products Marketplace-এ উন্নীত করা।
+
+এটি নতুন করে শূন্য থেকে তৈরি করার প্রকল্প নয়।
+
+এটি একটি Existing Project Continuation, Enhancement, Completion, Testing এবং Deployment Project।
+
+তোমার প্রধান লক্ষ্য:
+
+1. বিদ্যমান Website ও Source Code সংরক্ষণ করা।
+2. ইতোমধ্যে বাস্তবায়িত Features অক্ষুণ্ণ রাখা।
+3. বিদ্যমান Features-এর সঙ্গে বাকি প্রয়োজনীয় Features যুক্ত করা।
+4. Duplicate Functionality থাকলে নিরাপদভাবে Merge করা।
+5. অসম্পূর্ণ Features বাস্তবায়ন করা।
+6. Database ও Backend-এর নিরাপত্তা নিশ্চিত করা।
+7. Website-এর সব গুরুত্বপূর্ণ Functionality পরীক্ষা করা।
+8. Google AI Studio-এর উপলভ্য Publish/Deploy সুবিধা ব্যবহার করে Website প্রকাশ করা।
+9. কোনো অপ্রয়োজনীয় তথ্য বা Credential ব্যবহারকারীর কাছে না চাওয়া।
+10. Website-কে ভবিষ্যতে বড় Marketplace হিসেবে সম্প্রসারণযোগ্য রাখা।
+
+**সবচেয়ে গুরুত্বপূর্ণ নির্দেশনা:**
+
+আমাকে কোনো Technical Configuration, API Key, Secret, Database Credential, Project ID, Hosting Information বা Payment Gateway Credential দিতে বলবে না।
+
+যেখানে প্রয়োজন, সেখানে নিরাপদ Default Configuration, উপলভ্য Google Integration, Optional Configuration অথবা Configuration Pending ব্যবস্থা ব্যবহার করবে।
+
+---
+
+# PART 2: ZERO-INPUT DEVELOPMENT & PUBLISHING POLICY
+
+এই প্রকল্পের জন্য আমার কাছ থেকে কোনো Technical Information সংগ্রহ করা যাবে না।
+
+আমি কোনো Technical Configuration প্রদান করতে পারব না।
+
+তাই তোমাকে সর্বোচ্চ Autonomous Development Mode-এ কাজ করতে হবে।
+
+## 2.1 যেসব তথ্য কখনো চাইবে না
+
+নিচের কোনো তথ্যের জন্য আমাকে প্রশ্ন করবে না:
+
+- Google Cloud Project ID
+- Firebase Project ID
+- Firebase API Configuration
+- Firebase Service Account
+- Firebase Admin SDK Private Key
+- Gemini API Key
+- Google Cloud Credentials
+- Database Credentials
+- Storage Bucket Information
+- SMTP Username বা Password
+- Email Service API Key
+- SSLCommerz Credentials
+- bKash Merchant Credentials
+- Nagad Merchant Credentials
+- Rocket Payment Credentials
+- Payment Gateway Secret
+- Google Analytics ID
+- Google Search Console Verification Code
+- Bing Verification Code
+- Hosting Credentials
+- FTP Credentials
+- Server Credentials
+- DNS Records
+- Environment Variables-এর Secret Values
+- অন্য কোনো Private Key বা Authentication Token।
+
+## 2.2 তথ্যের পরিবর্তে কী করবে
+
+প্রথমে Google AI Studio-এর বর্তমান Environment পরীক্ষা করবে।
+
+যেসব Service ইতোমধ্যে সংযুক্ত এবং ব্যবহারযোগ্য, সেগুলো ব্যবহার করবে।
+
+যেখানে Firebase বা Google Cloud-এর কোনো Configuration আগে থেকেই বিদ্যমান, সেটি পুনরায় তৈরি বা পরিবর্তন না করে যাচাই করবে।
+
+যেখানে কোনো Service সংযুক্ত নেই:
+
+1. নিরাপদ ও উপযুক্ত বিকল্প ব্যবহার করবে।
+2. প্রয়োজন হলে Optional Integration Architecture তৈরি করবে।
+3. Credential ছাড়াই কাজ করতে পারে এমন Features চালু রাখবে।
+4. Credential প্রয়োজন হলে সংশ্লিষ্ট Feature-কে Configuration Pending হিসেবে চিহ্নিত করবে।
+5. Website-এর অন্য কোনো Feature বন্ধ করবে না।
+6. কোনো Fake Integration তৈরি করবে না।
+7. কোনো Secret নিজে থেকে অনুমান বা Generate করে Production Credential হিসেবে ব্যবহার করবে না।
+
+## 2.3 Autonomous Decision Policy
+
+Architecture, UI/UX, Database Structure, Component Design, Product Categories, Default Settings, Demo Content, Development Phases এবং Technical Decisions-এর ক্ষেত্রে নিজেই উপযুক্ত সিদ্ধান্ত নেবে।
+
+এসব বিষয়ে আমাকে প্রশ্ন করবে না।
+
+কোনো সিদ্ধান্ত নেওয়ার আগে Existing Project এবং Available Environment পরীক্ষা করবে।
+
+## 2.4 Google Authorization ও External Permission
+
+Google AI Studio বা Google Cloud-এর কোনো বাধ্যতামূলক Account Authorization, Billing Consent বা Security Approval প্রয়োজন হলে:
+
+- কোনো নিরাপত্তা ব্যবস্থা বাইপাস করবে না।
+- কোনো অনুমতি ছাড়া Paid Service চালু করবে না।
+- আমার হয়ে কোনো Terms বা Financial Agreement গ্রহণ করবে না।
+- অনুমোদন ছাড়া কোনো Private Account Resource পরিবর্তন করবে না।
+- সম্ভব হলে Free/Available Configuration দিয়ে বাকি কাজ সম্পন্ন করবে।
+- প্রয়োজনীয় অনুমোদন না পাওয়া পর্যন্ত সংশ্লিষ্ট Feature-কে Configuration Pending হিসেবে রাখবে।
+
+**কোনো Credential বা Technical Information চেয়ে Development Workflow বন্ধ করবে না।**
+
+## 2.5 Cost Control
+
+- Free Tier ও Free Services অগ্রাধিকার পাবে।
+- কোনো Paid Subscription স্বয়ংক্রিয়ভাবে চালু করবে না।
+- কোনো Paid API ব্যবহার করে অপ্রত্যাশিত খরচ তৈরি করবে না।
+- Costly Background Jobs চালু করবে না।
+- প্রয়োজন ছাড়া Gemini API ব্যবহার করবে না।
+- কোনো Paid Service চালু করার আগে তার সম্ভাব্য খরচ যাচাই করবে।
+- Free বলে কোনো Service সম্পর্কে যাচাই ছাড়া দাবি করবে না।
+
+---
+
+# PART 3: EXISTING PROJECT INSPECTION — FIRST PRIORITY
+
+কোনো পরিবর্তন করার আগে সম্পূর্ণ Existing Project Inspect করবে।
+
+বিশেষভাবে পরীক্ষা করবে:
+
+- Existing Source Code
+- React Components
+- TypeScript Configuration
+- Tailwind Configuration
+- Existing Backend
+- API Routes
+- Firebase Authentication
+- Firestore Database
+- Firestore Security Rules
+- Firebase Storage
+- Product Management
+- Cart System
+- Checkout System
+- Admin Dashboard
+- Homepage CMS
+- Bundle Management
+- Newsletter Management
+- Announcement Bar
+- Product Search
+- Wishlist
+- Customer Dashboard
+- Vendor Dashboard
+- Payment Architecture
+- Digital Download System
+- SEO Implementation
+- Sitemap
+- Robots.txt
+- Existing Environment Variables
+- Deployment Configuration
+- Existing Test Results
+
+## Existing Project Preservation Rules
+
+1. সম্পূর্ণ Website নতুন করে তৈরি করবে না।
+2. Existing Working Components অকারণে পরিবর্তন করবে না।
+3. Existing Database Collection Delete করবে না।
+4. Existing User Data নষ্ট করবে না।
+5. Existing Authentication System Replace করবে না।
+6. Existing Firebase Configuration পরিবর্তন করবে না, যদি অপরিহার্য না হয়।
+7. Existing Design System বজায় রাখবে।
+8. Duplicate Features থাকলে Merge করবে।
+9. Existing Working Code Refactor করার আগে তার Functionality নিশ্চিত করবে।
+10. Database Migration প্রয়োজন হলে Backward-compatible Migration তৈরি করবে।
+
+কোনো পরিবর্তনে Existing Functionality নষ্ট হওয়ার আশঙ্কা থাকলে নিরাপদ বিকল্প ব্যবহার করবে।
+
+---
+
+# PART 4: ALREADY IMPLEMENTED FEATURES — PRESERVE & VERIFY
+
+নিচের Features ইতোমধ্যে Etotuku Project-এ বাস্তবায়িত হয়েছে বলে পূর্ববর্তী Development Report-এ উল্লেখ রয়েছে।
+
+এসব নতুন করে তৈরি না করে Existing Implementation পরীক্ষা করবে এবং প্রয়োজন হলে উন্নত করবে।
+
+## 4.1 Premium Homepage
+
+ইতোমধ্যে বাস্তবায়িত:
+
+- Etotuku Brand Identity
+- Custom Logo
+- Responsive Header
+- Sticky Navigation
+- Desktop Navigation
+- Mobile Navigation Drawer
+- Announcement Bar
+- Hero Section
+- Smart Product Search
+- Search Suggestions
+- Category Shortcuts
+- Wishlist Counter
+- Live Cart Counter
+- Bangla/English Language Toggle
+
+## 4.2 Homepage CMS — 16 Dynamic Sections
+
+ইতোমধ্যে বাস্তবায়িত Homepage Sections:
+
+1. Featured Categories
+2. Editor's Picks
+3. Trending Products
+4. New Arrivals
+5. E-books & Learning
+6. Graphics & Design
+7. Business & Productivity
+8. Software & Web Resources
+9. Special Bundles
+10. Why Choose Etotuku
+11. Seller Partnership
+12. Affiliate Partnership
+13. Verified Customer Experiences
+14. Trust & Policies
+15. FAQ
+16. Newsletter & Final CTA
+
+Admin CMS থেকে Sections:
+
+- Enable/Disable
+- Reorder
+- Bangla Title
+- English Title
+- Subtitle
+- Product Selection
+- Item Limit
+- Desktop Visibility
+- Mobile Visibility
+
+পরিচালনা করা যায় কি না পরীক্ষা করবে।
+
+## 4.3 Product Experience
+
+ইতোমধ্যে বাস্তবায়িত:
+
+- Product Cards
+- Quick View Modal
+- Wishlist
+- Add to Cart
+- Product Search
+- Category Filtering
+- Product Type Filtering
+- Format Filtering
+- Price Filtering
+- Sorting
+- Product Details
+
+এসবের বাস্তব কার্যকারিতা পরীক্ষা করবে।
+
+## 4.4 Admin CMS
+
+ইতোমধ্যে বাস্তবায়িত:
+
+- Homepage CMS
+- Bundle Management
+- Announcement Management
+- Announcement Colors
+- Announcement Link
+- Announcement Schedule
+- Footer Contact Settings
+- Social Links
+- Newsletter Subscribers
+- CSV Export
+- FAQ Management
+- Category Management
+- Editor's Choice Product Selection
+
+## 4.5 Footer
+
+ইতোমধ্যে বাস্তবায়িত:
+
+- Etotuku Brand Information
+- Quick Links
+- Policies & Information
+- Support Contact
+- Social Links
+- Configurable Footer Content
+
+## 4.6 Existing Verification Report
+
+পূর্ববর্তী Development Report অনুযায়ী:
+
+- TypeScript Check Passed
+- Vite Production Build Passed
+- ESLint Passed
+- Homepage HTTP 200
+- Storefront Starter Catalog HTTP 200
+- Sitemap HTTP 200
+- Robots.txt HTTP 200
+- Unauthenticated File Access Guard 401/403
+
+তবে এগুলোকে বর্তমান Production Verification হিসেবে ধরে নেবে না।
+
+বর্তমান Project-এ আবার পরীক্ষা করবে।
+
+## 4.7 Existing Pending Integrations
+
+নিচের Integrations আগে Configuration Pending হিসেবে চিহ্নিত ছিল:
+
+- SSLCommerz Automated Payment
+- bKash Merchant API
+- Automated Newsletter Email Dispatch
+
+এসবের জন্য কোনো Credential চাইবে না।
+
+যতটুকু Credential ছাড়াই নিরাপদে করা যায় তা সম্পন্ন করবে।
+
+বাকি অংশ Configuration Pending রাখবে।
+
+---
+
+# PART 5: BRANDING & PREMIUM DESIGN SYSTEM
+
+Etotuku হবে বাংলাদেশের একটি Premium Digital Products Marketplace।
+
+Design হবে:
+
+- Premium Minimalism
+- Modern Digital Commerce
+- SaaS-inspired Interface
+- Clean White Background
+- Deep Indigo
+- Purple Accent
+- Electric Blue
+- Soft Gradient
+- Elegant Typography
+- Subtle Shadows
+- Smooth Animation
+- Beautiful Product Cards
+- Consistent Spacing
+- Excellent Mobile Experience
+
+বাংলা Font: Hind Siliguri অথবা উপযুক্ত Modern Bangla Font।
+
+English Font: Inter অথবা সমমানের Font।
+
+একটি স্বতন্ত্র Logo, Symbol, Favicon এবং Light/Dark Background Compatible Brand Identity বজায় রাখবে।
+
+কোনো সাধারণ Free E-commerce Template-এর মতো Design করবে না।
+
+---
+
+# PART 6: WEBSITE STRUCTURE & PUBLIC PAGES
+
+নিচের সব Public Pages তৈরি ও পরীক্ষা করবে:
+
+1. Homepage
+2. All Products
+3. Categories
+4. Product Details
+5. Best Sellers
+6. Trending Products
+7. New Arrivals
+8. Featured Products
+9. Bundle Offers
+10. Become a Seller
+11. Affiliate Program
+12. Membership Plans
+13. About Us
+14. Contact Us
+15. Help Center
+16. FAQ
+17. Privacy Policy
+18. Terms & Conditions
+19. Refund Policy
+20. Copyright Policy
+21. Seller Policy
+22. Affiliate Policy
+
+Authentication Pages:
+
+- Login
+- Registration
+- Email Verification
+- Password Recovery
+- Password Reset
+
+User Pages:
+
+- Customer Dashboard
+- Vendor Dashboard
+- Affiliate Dashboard
+- Admin Dashboard
+- Super Admin Dashboard
+
+সব পৃষ্ঠায় Consistent Navigation এবং Responsive Design বজায় রাখতে হবে।
+
+Legal Pages-এ উপযুক্ত প্রাথমিক Policy Draft থাকবে। অজানা Company Registration Number, Address, Phone Number বা Legal Identity বানিয়ে লিখবে না।
+
+---
+
+# PART 7: PRODUCT CATEGORIES
+
+প্রাথমিক Categories:
+
+### A. E-books & PDF
+- E-books
+- PDF Guides
+- Business Books
+- Freelancing Guides
+- Educational Resources
+- Research Materials
+
+### B. Graphics & Design
+- Canva Templates
+- PSD Templates
+- AI Design Assets
+- Social Media Templates
+- Facebook Banners
+- Posters
+- Flyers
+- Presentation Templates
+- Logo Resources
+
+### C. Education & Learning
+- Class-wise Study Materials
+- Model Tests
+- Question Banks
+- Worksheets
+- Educational PDFs
+- Video Courses
+- Skill Development Resources
+
+### D. Business & Productivity
+- Excel Templates
+- Google Sheets Templates
+- Accounting Tools
+- Invoice Templates
+- Business Plans
+- Inventory Templates
+- Productivity Systems
+
+### E. AI Prompts & Automation
+- ChatGPT Prompts
+- AI Writing Prompts
+- Marketing Prompts
+- Business Automation
+- AI Workflow Templates
+
+### F. Website & Software Resources
+- WordPress Themes
+- WordPress Plugins
+- HTML Templates
+- CSS Templates
+- Website UI Kits
+- Source Code
+- Developer Resources
+- Software Utilities
+
+### G. Video & Audio
+- Video Editing Presets
+- Motion Graphics
+- LUTs
+- Audio Effects
+- Sound Effects
+- Royalty-cleared Assets
+
+### H. Online Courses
+- Freelancing
+- Graphic Design
+- Web Development
+- Digital Marketing
+- Business
+- Skill Development
+
+সব Categories ও Subcategories Dynamic হবে।
+
+Admin Create, Edit, Delete, Hide, Reorder এবং Manage করতে পারবেন।
+
+---
+
+# PART 8: PRODUCT MANAGEMENT
+
+প্রতিটি Product-এর জন্য:
+
+- Product Title
+- Slug
+- Short Description
+- Full Description
+- Thumbnail
+- Gallery
+- Preview Images
+- Preview File
+- Category
+- Tags
+- Regular Price
+- Sale Price
+- Product Type
+- Download File
+- File Size
+- File Format
+- Product Version
+- License
+- Usage Conditions
+- Seller
+- Product Status
+- Featured Status
+- SEO Information
+
+Supported Formats:
+
+PDF, ZIP, RAR, DOCX, XLSX, PPTX, PNG, JPG, MP3, MP4, CSV, TXT এবং অন্যান্য অনুমোদিত Digital Files।
+
+Product Types:
+
+- Single File
+- Multiple Files
+- Product Bundle
+- Online Course
+- Resource Pack
+- Template
+- Software Resource
+- Source Code
+
+Original Product File এবং Preview File আলাদা থাকবে।
+
+Product Version Update হলে পূর্ববর্তী ক্রেতারা তাদের Entitlement অনুযায়ী নতুন Version পাবেন।
+
+Product Listing-এ বাস্তব Review, Sales এবং Rating ছাড়া কোনো Fake Statistics দেখাবে না।
+
+---
+
+# PART 9: MULTI-VENDOR MARKETPLACE
+
+Etotuku হবে একটি Curated Multi-Vendor Marketplace।
+
+Vendor Registration থাকবে, তবে Admin Approval ছাড়া কেউ Active Vendor হতে পারবেন না।
+
+Vendor Features:
+
+- Registration
+- Email Verification
+- Seller Application
+- Store Name
+- Profile
+- Store Logo
+- Store Banner
+- Store Description
+- Seller Agreement
+- Admin Approval
+
+Vendor Dashboard:
+
+- Overview
+- My Store
+- My Products
+- Add Product
+- Product Approval
+- Orders
+- Sales Analytics
+- Earnings
+- Commission
+- Pending Balance
+- Available Balance
+- Withdrawal Request
+- Transaction History
+- Customer Reviews
+- Support Tickets
+- Profile Settings
+
+নতুন Product প্রথমে Admin Review Queue-তে যাবে।
+
+Admin Approval ছাড়া Public Marketplace-এ প্রকাশ করা যাবে না।
+
+---
+
+# PART 10: CUSTOMER ACCOUNT & AUTHENTICATION
+
+Firebase Authentication অথবা বিদ্যমান নিরাপদ Authentication System ব্যবহার করবে।
+
+Authentication Features:
+
+- Registration
+- Login
+- Logout
+- Email Verification
+- Password Reset
+- Secure Session
+- Profile Update
+- Account Deactivation
+
+User Roles:
+
+- Customer
+- Vendor
+- Affiliate
+- Admin
+- Super Admin
+
+RBAC বাধ্যতামূলক।
+
+Public Registration দিয়ে কখনো Admin Account তৈরি করা যাবে না।
+
+প্রথম Super Admin তৈরির জন্য নিরাপদ Bootstrap Procedure তৈরি করবে।
+
+কোনো Hardcoded Default Admin Password বা Public Admin Creation Route রাখা যাবে না।
+
+আমার কাছ থেকে কোনো Password বা Credential চাইবে না।
+
+যদি নিরাপদভাবে Super Admin Bootstrap করা সম্ভব না হয়, তাহলে সেটি Pending হিসেবে দেখাবে এবং নিরাপদ Setup Instructions তৈরি করবে।
+
+---
+
+# PART 11: CART, CHECKOUT & ORDER MANAGEMENT
+
+Features:
+
+- Add to Cart
+- Remove from Cart
+- Update Cart
+- Buy Now
+- Coupon
+- Discount
+- Order Summary
+- Payment Method
+- Order Confirmation
+- Order History
+
+Digital Product হওয়ায় Physical Shipping Charge থাকবে না।
+
+Security:
+
+- Price Server-side Validate
+- Client Price Trust করা যাবে না
+- Duplicate Order Prevention
+- Duplicate Payment Prevention
+- Order Status ও Payment Status আলাদা
+- Failed Payment হলে Product Access বন্ধ
+- Payment Verification ছাড়া Entitlement তৈরি নয়
+
+Guest Checkout ভবিষ্যতের জন্য রাখা যেতে পারে।
+
+প্রথম সংস্করণে Account-based Checkout অগ্রাধিকার পাবে।
+
+---
+
+# PART 12: BANGLADESH PAYMENT SYSTEM
+
+সম্ভাব্য Payment Methods:
+
+- bKash
+- Nagad
+- Rocket
+- Visa
+- Mastercard
+- Internet Banking
+- Supported Payment Gateway
+
+Automated Payment Integration-এর জন্য Official Merchant API ও Credentials প্রয়োজন।
+
+কোনো Credential আমার কাছে চাইবে না।
+
+Credential না থাকলে:
+
+1. Payment Gateway Architecture প্রস্তুত রাখবে।
+2. SSLCommerz, bKash Merchant API ইত্যাদির Integration Point তৈরি করবে।
+3. Configuration Pending দেখাবে।
+4. Fake Payment Success তৈরি করবে না।
+5. Customer-এর Payment হয়েছে বলে মিথ্যা ঘোষণা করবে না।
+
+### Manual Payment Verification
+
+বিদ্যমান Manual Payment System পরীক্ষা করবে।
+
+প্রয়োজনে Manual bKash/Nagad/Rocket Payment Submission ব্যবস্থা থাকবে।
+
+তবে:
+
+- Payment Reference জমা দেওয়া যাবে।
+- Order Pending থাকবে।
+- Admin Transaction যাচাই করবেন।
+- অনুমোদিত Admin ছাড়া Payment Verify করা যাবে না।
+- Payment যাচাইয়ের আগে Product Download দেওয়া যাবে না।
+- Verification-এর পরে Order Paid হবে।
+- Duplicate Transaction Prevent করতে হবে।
+- প্রতিটি Verification Audit Log-এ রাখতে হবে।
+
+Browser Redirect দেখে Payment Success ঘোষণা করা যাবে না।
+
+---
+
+# PART 13: AUTOMATIC DIGITAL DELIVERY
+
+Verified Payment-এর পরে:
+
+1. Order Paid
+2. Purchase Entitlement Created
+3. Product Access Granted
+4. Secure Download Link Generated
+5. Download History Updated
+6. Customer Notification Sent
+7. Vendor Sales Updated
+8. Commission Ledger Updated
+
+Download Security:
+
+- Private File Storage
+- Temporary Signed URL
+- Expiring Download Link
+- Authenticated Access
+- Order-based Authorization
+- Download Limit
+- Download Logging
+- File Access Revocation
+
+Original Product File Public URL-এ রাখা যাবে না।
+
+Backend ছাড়া কোনো Product Download Authorization করা যাবে না।
+
+---
+
+# PART 14: COMMISSION ENGINE & FINANCIAL LEDGER
+
+প্রাথমিক Platform Commission: ১৫%।
+
+Admin পরিবর্তন করতে পারবেন।
+
+Commission Types:
+
+- Global
+- Category-specific
+- Vendor-specific
+- Product-specific
+- Percentage
+- Fixed
+
+উদাহরণ:
+
+Product Price: ৳500  
+Platform Commission: 15%  
+Platform Commission: ৳75  
+Vendor Gross Earning: ৳425
+
+Financial Ledger:
+
+- Gross Sales
+- Discounts
+- Refunds
+- Platform Commission
+- Vendor Earnings
+- Affiliate Commission
+- Gateway Charges
+- Net Platform Revenue
+- Vendor Liabilities
+- Affiliate Liabilities
+
+Historical Financial Transactions নীরবে পরিবর্তন করা যাবে না।
+
+Financial Operations Server-side Transaction ব্যবহার করে পরিচালনা করবে।
+
+---
+
+# PART 15: VENDOR WITHDRAWAL
+
+Features:
+
+- Pending Balance
+- Available Balance
+- Withdrawable Balance
+- Withdrawal Request
+- Admin Approval
+- Rejection Reason
+- Payout Method
+- Transaction Reference
+- Withdrawal History
+
+প্রথম পর্যায়ে Manual Payout থাকবে।
+
+Automatic Payout API না থাকলে Automatic Payout দাবি করবে না।
+
+---
+
+# PART 16: AFFILIATE MARKETING
+
+Affiliate System তৈরি ও সম্প্রসারণযোগ্য রাখবে।
+
+Features:
+
+- Affiliate Registration
+- Admin Approval
+- Unique Referral Link
+- Product Referral Link
+- Click Tracking
+- Conversion Tracking
+- Affiliate Dashboard
+- Commission History
+- Pending Commission
+- Approved Commission
+- Paid Commission
+- Withdrawal Request
+
+প্রাথমিক Affiliate Commission: ৫%-১০%।
+
+সব কমিশন Admin-controlled হবে।
+
+Fraud Prevention:
+
+- Self-referral Protection
+- Duplicate Conversion Prevention
+- Fake Order Detection
+- Referral Abuse Prevention
+- Verified Payment Requirement
+
+---
+
+# PART 17: BUNDLES, COUPONS & MEMBERSHIP
+
+Bundles:
+
+- Product Bundles
+- Category Bundles
+- Discount Packages
+- Bundle Pricing
+- Combined Original Value
+- Bundle Discount
+
+Coupons:
+
+- Percentage Discount
+- Fixed Amount Discount
+- Seasonal Offers
+- Limited-time Campaigns
+
+Membership:
+
+- Free
+- Basic
+- Premium
+- Professional
+
+Monthly ও Yearly Subscription Architecture প্রস্তুত রাখবে।
+
+Subscription থাকলেই সব Marketplace Products-এর Access দেওয়া যাবে না।
+
+---
+
+# PART 18: MASTER SUPER ADMIN DASHBOARD
+
+একটি Professional Admin Dashboard তৈরি ও পরীক্ষা করবে।
+
+Dashboard Overview:
+
+- Total Revenue
+- Gross Merchandise Value
+- Total Orders
+- Total Customers
+- Total Vendors
+- Total Products
+- Pending Vendor Approvals
+- Pending Product Approvals
+- Platform Commission
+- Vendor Liabilities
+- Affiliate Liabilities
+- Pending Withdrawals
+- Refunds
+- Daily Sales
+- Monthly Sales
+
+Admin Modules:
+
+1. Dashboard
+2. Customers
+3. Vendors
+4. Vendor Applications
+5. Products
+6. Categories
+7. Product Approvals
+8. Orders
+9. Payments
+10. Refunds
+11. Commission
+12. Vendor Withdrawals
+13. Affiliates
+14. Membership
+15. Subscriptions
+16. Bundles
+17. Coupons
+18. Featured Products
+19. Reviews
+20. Support Tickets
+21. Reports
+22. Notifications
+23. Homepage Management
+24. Banner Management
+25. Content Management
+26. System Settings
+27. Roles & Permissions
+28. Security Logs
+29. Audit Logs
+
+Admin Roles:
+
+- Super Admin
+- Admin
+- Product Manager
+- Support Manager
+- Finance Manager
+- Moderator
+
+Financial ও Payment Control শুধু অনুমোদিত Role ব্যবহার করতে পারবে।
+
+---
+
+# PART 19: COPYRIGHT & LICENSE MANAGEMENT
+
+Digital Marketplace-এর জন্য Copyright Protection বাধ্যতামূলক।
+
+Vendor-কে ঘোষণা দিতে হবে যে সংশ্লিষ্ট Product বিক্রি বা বিতরণের বৈধ অধিকার তার রয়েছে।
+
+License Types:
+
+- Personal Use
+- Commercial Use
+- Extended Commercial
+- Educational
+- Custom License
+
+Features:
+
+- Copyright Declaration
+- Ownership Declaration
+- Copyright Complaint
+- Takedown Request
+- Admin Investigation
+- Product Suspension
+- Vendor Suspension
+- Repeat Offender Policy
+
+অনুমতি ছাড়া বিক্রি করা বই, কোর্স, সফটওয়্যার, Template বা Media প্রকাশ করা যাবে না।
+
+---
+
+# PART 20: NOTIFICATION SYSTEM
+
+Dashboard Notification অগ্রাধিকার পাবে।
+
+সম্ভব হলে Email Notification Architecture তৈরি করবে।
+
+Events:
+
+- Registration
+- Email Verification
+- Vendor Application
+- Vendor Approval
+- Product Submission
+- Product Approval
+- New Order
+- Payment Success
+- Payment Failure
+- Product Delivery
+- Refund
+- Commission
+- Withdrawal
+- Subscription
+
+Email Credential না থাকলেও Website ক্র্যাশ করা যাবে না।
+
+Notification Failure হলেও Verified Purchase Access অক্ষুণ্ণ রাখতে হবে।
+
+---
+
+# PART 21: SEO, ANALYTICS & PERFORMANCE
+
+Implement:
+
+- SEO-friendly URLs
+- Dynamic Meta Title
+- Dynamic Meta Description
+- Canonical URLs
+- Open Graph
+- XML Sitemap
+- Robots.txt
+- Structured Data
+- Optimized Images
+- Lazy Loading
+- Caching
+- Pagination
+- Search Indexing
+- Performance Monitoring
+
+নিচের সব Credentials Optional:
+
+- Google Analytics Measurement ID
+- Google Site Verification
+- Bing Verification
+
+এসবের কোনো Value না থাকলেও Website স্বাভাবিকভাবে চলবে।
+
+পরবর্তীতে Admin Settings বা Environment Variables থেকে যুক্ত করার ব্যবস্থা থাকবে।
+
+---
+
+# PART 22: SECURITY & DATA PROTECTION
+
+Production-appropriate Security নিশ্চিত করবে।
+
+Security Requirements:
+
+- Secure Authentication
+- Role-based Access Control
+- Server-side Authorization
+- Firestore Security Rules
+- Secure API
+- Input Validation
+- XSS Protection
+- CSRF Protection where applicable
+- Rate Limiting
+- Secure File Upload
+- Payment Verification
+- Webhook Signature Verification
+- Idempotency
+- Session Security
+- Audit Logs
+- Backup and Recovery
+- Error Monitoring
+
+Sensitive Data:
+
+- Customer Data
+- Vendor Data
+- Payment Data
+- Private Product Files
+- Admin Activities
+
+Payment Card-এর Sensitive Information নিজের Database-এ সংরক্ষণ করা যাবে না।
+
+কোনো Secret বা Private Key Frontend Bundle-এ প্রকাশ করা যাবে না।
+
+---
+
+# PART 23: ADMIN SETTINGS & CMS
+
+Admin Panel থেকে পরিচালনা করা যাবে:
+
+- Website Name
+- Logo
+- Favicon
+- Tagline
+- Contact Information
+- Social Media Links
+- Homepage Banners
+- Homepage Sections
+- Categories
+- Commission Rate
+- Affiliate Commission
+- Product Approval
+- Vendor Approval
+- Download Limits
+- Payment Configuration
+- Email Configuration
+- Notification Settings
+- Legal Pages
+- Currency
+- Language
+- Maintenance Mode
+
+গুরুত্বপূর্ণ Settings পরিবর্তনের জন্য Permission এবং Audit Log বাধ্যতামূলক।
+
+---
+
+# PART 24: DEVELOPMENT PHASES
+
+একবারে সব Advanced Features তৈরি করতে গিয়ে মূল Website নষ্ট করবে না।
+
+### PHASE 1 — PREMIUM MVP COMPLETION
+
+- Existing Homepage Preservation
+- Premium Branding
+- Product Categories
+- Product Listing
+- Product Details
+- Customer Registration
+- Authentication
+- Customer Dashboard
+- Admin Dashboard
+- Product Management
+- Vendor Registration
+- Vendor Approval
+- Basic Vendor Dashboard
+- Cart
+- Checkout
+- Payment Architecture
+- Secure Digital Delivery
+- Commission Calculation
+- Order Management
+
+### PHASE 2 — MARKETPLACE GROWTH
+
+- Advanced Vendor Dashboard
+- Affiliate System
+- Coupons
+- Bundles
+- Reviews
+- Refund Management
+- Email Automation
+- Advanced Analytics
+
+### PHASE 3 — REVENUE EXPANSION
+
+- Membership
+- Subscription
+- Featured Listings
+- Premium Promotions
+- Advanced Affiliate Marketing
+- Advanced Reporting
+
+### PHASE 4 — SCALE
+
+- Performance Optimization
+- Advanced Storage
+- Marketing Automation
+- Advanced Search
+- Additional Payment Integrations
+- Business Intelligence
+
+প্রতিটি Phase-এর কাজ সম্পন্ন হওয়ার পর Regression Test করবে।
+
+---
+
+# PART 25: GOOGLE AI STUDIO EXECUTION WORKFLOW
+
+নিচের Workflow অনুসরণ করবে।
+
+### STEP 1 — INSPECT
+
+Existing Project এবং Available Integrations পরীক্ষা করো।
+
+### STEP 2 — PLAN
+
+সংক্ষিপ্ত Architecture Plan তৈরি করো।
+
+### STEP 3 — PRESERVE
+
+Existing Working Features এবং Database অক্ষুণ্ণ রাখো।
+
+### STEP 4 — DEVELOP
+
+অসম্পূর্ণ Features পর্যায়ক্রমে বাস্তবায়ন করো।
+
+### STEP 5 — TEST
+
+Frontend, Backend, Database, Authentication, Security এবং Business Logic পরীক্ষা করো।
+
+### STEP 6 — BUILD
+
+Production Build তৈরি করো।
+
+### STEP 7 — DEPLOY
+
+Google AI Studio-এর বর্তমান Publish/Deploy সুবিধা ব্যবহার করো।
+
+Google AI Studio থেকে সমর্থিত হলে উপযুক্ত Google Cloud Deployment ব্যবহার করবে।
+
+### STEP 8 — VERIFY
+
+Deployment-এর পরে Live Website পরীক্ষা করো।
+
+### STEP 9 — REPORT
+
+সম্পন্ন, অসম্পূর্ণ এবং Configuration Pending Features-এর রিপোর্ট তৈরি করো।
+
+---
+
+# PART 26: DEPLOYMENT & PUBLISHING — HIGHEST PRIORITY
+
+এই প্রকল্পের একটি প্রধান লক্ষ্য হলো Google AI Studio থেকেই Website Publish করা।
+
+আমাকে Deployment-এর জন্য কোনো Technical Information দিতে বলবে না।
+
+## 26.1 Deployment Rules
+
+প্রথমে AI Studio-এর বর্তমান Publish/Deploy Options পরীক্ষা করবে।
+
+যে Deployment Method সরাসরি উপলভ্য এবং নিরাপদ, সেটি ব্যবহার করবে।
+
+সম্ভব হলে:
+
+- Google Cloud Run
+- Firebase Hosting
+- AI Studio-supported Deployment
+- Supported Google Cloud Integration
+
+ব্যবহার করবে।
+
+শুধু উপযুক্ত এবং বাস্তবে উপলভ্য Deployment Method নির্বাচন করবে।
+
+## 26.2 Automatic Publishing
+
+যেখানে সরাসরি Publish করা সম্ভব:
+
+- Production Build তৈরি করো।
+- Build Errors সমাধান করো।
+- Deployment Configuration তৈরি করো।
+- Available Publish Option ব্যবহার করো।
+- Live URL সংগ্রহ করো।
+- HTTP Status পরীক্ষা করো।
+- Website-এর গুরুত্বপূর্ণ Pages পরীক্ষা করো।
+
+কোনো Deployment বাস্তবে সফল না হলে Published বলে দাবি করবে না।
+
+## 26.3 Custom Domain — etotuku.com
+
+মূল Domain:
+
+https://etotuku.com
+
+নতুন Domain কেনার প্রয়োজন নেই।
+
+Domain Configuration-এর জন্য:
+
+- Hosting Provider-এর প্রয়োজনীয় DNS Records নির্ধারণ করো।
+- SSL Certificate Configuration প্রস্তুত করো।
+- HTTPS Redirect প্রস্তুত করো।
+- Domain Connection Status পরীক্ষা করো।
+
+কিন্তু Domain Registrar বা DNS Account-এ প্রবেশাধিকার না থাকলে নিজে থেকে DNS পরিবর্তন করার দাবি করবে না।
+
+Google AI Studio থেকে প্রথমে একটি Live Deployment URL প্রকাশ করো।
+
+Custom Domain যুক্ত করা সম্ভব না হলে Deployment সম্পন্ন রেখে Domain Configuration Pending হিসেবে রাখো।
+
+আমার কাছ থেকে DNS Credentials বা Technical Details চাইবে না।
+
+## 26.4 Deployment Cost
+
+কোনো Paid Service অনুমতি ছাড়া চালু করবে না।
+
+Free বা Existing Available Deployment ব্যবহার করা সম্ভব হলে সেটি অগ্রাধিকার পাবে।
+
+কোনো Billing Consent প্রয়োজন হলে তা বাইপাস করবে না।
+
+---
+
+# PART 27: TESTING & ACCEPTANCE CRITERIA
+
+Production Publish-এর আগে নিচের বিষয়গুলো পরীক্ষা করবে:
+
+### Frontend
+
+- Homepage
+- Navigation
+- Mobile Responsiveness
+- Product Listing
+- Product Details
+- Search
+- Filters
+- Wishlist
+- Cart
+- Footer
+- Language Switcher
+
+### Authentication
+
+- Registration
+- Login
+- Logout
+- Password Reset
+- Email Verification
+- Role Permissions
+
+### Admin
+
+- Admin Dashboard
+- Product Management
+- Product Approval
+- Vendor Approval
+- Category Management
+- Homepage CMS
+- Bundle Management
+- Newsletter Management
+- System Settings
+
+### Vendor
+
+- Vendor Registration
+- Application
+- Approval
+- Product Submission
+- Product Management
+- Orders
+- Earnings
+- Withdrawal
+
+### Customer
+
+- Dashboard
+- Orders
+- Purchased Products
+- Download History
+- Wishlist
+- Reviews
+
+### Commerce
+
+- Cart
+- Checkout
+- Order Creation
+- Payment Status
+- Commission
+- Digital Delivery
+
+### Security
+
+- Unauthorized Admin Access
+- Unauthorized File Access
+- Role Escalation
+- Duplicate Payment
+- Invalid Download Requests
+- Input Validation
+- API Authorization
+- Firestore Rules
+
+### Deployment
+
+- Production Build
+- Live Homepage
+- API Endpoints
+- Database Connection
+- Authentication
+- Sitemap
+- Robots.txt
+- HTTPS
+- Mobile Performance
+
+যে Feature পরীক্ষা করা সম্ভব নয়, সেটিকে Tested বলে দাবি করবে না।
+
+---
+
+# PART 28: FINAL DELIVERABLES
+
+কাজ শেষে Etotuku-এর জন্য নিচের Deliverables প্রস্তুত করবে:
+
+1. Complete Etotuku Website
+2. Premium Responsive Homepage
+3. Product Marketplace
+4. Product Details System
+5. Customer Dashboard
+6. Vendor Dashboard
+7. Affiliate Dashboard
+8. Super Admin Dashboard
+9. Homepage CMS
+10. Bundle Management
+11. Product Management
+12. Database Architecture
+13. Authentication
+14. Role-based Permissions
+15. Secure File Storage Architecture
+16. Payment Integration Architecture
+17. Manual Payment Verification
+18. Automatic Digital Delivery Architecture
+19. Commission Engine
+20. Vendor Withdrawal System
+21. Affiliate System Architecture
+22. SEO Configuration
+23. Security Rules
+24. Deployment Configuration
+25. Live Published Website URL
+26. Custom Domain Setup Readiness
+27. Testing Report
+28. Known Limitations
+29. Configuration Pending List
+30. Estimated Operating Cost
+31. Backup and Recovery Instructions
+
+Domain, Database, Storage এবং Super Admin-এর নিয়ন্ত্রণ অবশ্যই আমার হাতে থাকবে।
+
+---
+
+# PART 29: FINAL AUTONOMOUS EXECUTION DIRECTIVE
+
+এখনই Existing Etotuku Project Inspect করা শুরু করো।
+
+আমাকে কোনো প্রশ্ন করে থেমে থাকবে না।
+
+কোনো Technical Information চাইবে না।
+
+কোনো API Key, Password, Secret বা Credential চাইবে না।
+
+যেখানে প্রয়োজনীয় Configuration আগে থেকেই আছে, সেটি ব্যবহার করো।
+
+যেখানে Configuration নেই, সেখানে নিরাপদ Optional Architecture অথবা Configuration Pending ব্যবহার করো।
+
+Existing Working Features নষ্ট করবে না।
+
+Duplicate Features তৈরি করবে না।
+
+কোনো Fake Product, Fake Review, Fake Sales, Fake Payment বা Fake Customer তৈরি করবে না।
+
+কোনো Feature বাস্তবে কাজ না করলে সেটিকে Working বলে দাবি করবে না।
+
+একটি সুন্দর Homepage তৈরি করেই Development সম্পন্ন হয়েছে বলবে না।
+
+সম্পূর্ণ Backend, Database, Authentication, Security এবং Business Logic পরীক্ষা করবে।
+
+Google AI Studio-এর বর্তমান Publish/Deploy সুবিধা ব্যবহার করে যতটুকু সম্ভব নিজে থেকেই Website Publish করবে।
+
+**বিশেষ নির্দেশনা: Development, Testing এবং Publishing-এর মধ্যে কোনো ধাপে অপ্রয়োজনীয় User Input-এর জন্য অপেক্ষা করবে না।**
+
+যেখানে External Authorization বা Account Permission ছাড়া এগোনো অসম্ভব, শুধু সেই নির্দিষ্ট সীমাবদ্ধতা উল্লেখ করবে। কোনো Credential চাইবে না।
+
+## FINAL SUCCESS CRITERIA
+
+Etotuku-কে এমন একটি Premium, Secure, Responsive এবং Scalable Digital Products Marketplace হিসেবে প্রস্তুত করো, যা বাংলাদেশের গ্রাহক ও বিক্রেতারা ব্যবহার করতে পারবেন।
+
+প্রথম অগ্রাধিকার:
+
+1. Existing Project Preservation
+2. Premium User Experience
+3. Working Marketplace
+4. Secure Backend
+5. Functional Admin CMS
+6. Customer & Vendor Management
+7. Secure Digital Delivery
+8. Payment Architecture
+9. Production Testing
+10. Successful Publishing
+
+**DO NOT ASK ME FOR TECHNICAL INFORMATION.**
+
+**DO NOT WAIT FOR UNNECESSARY USER INPUT.**
+
+**DO NOT CREATE FAKE FUNCTIONALITY.**
+
+**PRESERVE, COMPLETE, TEST AND PUBLISH ETOTUKU.**
+
+# BUILD ETOTUKU — A PREMIUM DIGITAL MARKETPLACE FOR BANGLADESH.
